@@ -1,0 +1,1252 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>열·힘의 작용 입학시험 대비</title>
+<meta name="description" content="중1 과학 「힘의 작용」·「열」 단원 입학시험 대비 문제집 30문항. 단원·난이도 필터, 즉시 채점, 단계별 해설, 오답 다시 풀기, 정답률 요약.">
+<meta name="theme-color" content="#F4F0E4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101720" media="(prefers-color-scheme: dark)">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--paper); }
+
+:root {
+  color-scheme: light dark;
+  --font-read: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --font-title: "Hahmlet", "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", serif;
+
+  --paper: #F4F0E4;
+  --paper-2: #FAF7EC;
+  --card: #FFFEF9;
+  --card-2: #F7F3E7;
+  --ink: #222A36;
+  --ink-2: #54606E;
+  --ink-3: #8792A0;
+  --line: #DFD8C6;
+  --line-strong: #CBC2AC;
+  --ok: #1E7A4E;
+  --ok-soft: #E1F2E6;
+  --no: #C14438;
+  --no-soft: #FAE6E1;
+  --amber: #9A6406;
+  --amber-soft: #FAEFD4;
+  --shadow: 0 1px 2px rgba(30, 38, 50, .05), 0 16px 32px -20px rgba(30, 38, 50, .3);
+  --shadow-sm: 0 1px 2px rgba(30, 38, 50, .06), 0 5px 12px -9px rgba(30, 38, 50, .22);
+
+  /* 단원 색 */
+  --c-force: #35589E;      --c-force-soft: #E4EAF7;
+  --c-heat: #BE4726;       --c-heat-soft: #FAE7DE;
+  --c-basic: #22724E;      --c-basic-soft: #E0F0E4;
+  --c-adv: #7A3E9E;        --c-adv-soft: #F0E4F8;
+
+  --grid: rgba(40, 60, 90, .045);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101720;
+    --paper-2: #141C27;
+    --card: #1A2430;
+    --card-2: #1E2937;
+    --ink: #E9EEF4;
+    --ink-2: #A9B6C4;
+    --ink-3: #727F8D;
+    --line: #2A3846;
+    --line-strong: #3A4C5D;
+    --ok: #6FCF98;
+    --ok-soft: #143425;
+    --no: #F09184;
+    --no-soft: #3E211C;
+    --amber: #E7B457;
+    --amber-soft: #3A2D12;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 18px 34px -20px rgba(0,0,0,.75);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.4), 0 6px 14px -10px rgba(0,0,0,.6);
+
+    --c-force: #85A7E8;   --c-force-soft: #1B2942;
+    --c-heat: #F09470;    --c-heat-soft: #3D211A;
+    --c-basic: #6FCF98;   --c-basic-soft: #153325;
+    --c-adv: #C39BEB;     --c-adv-soft: #2C1E3D;
+    --grid: rgba(150, 180, 220, .05);
+  }
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-read);
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.app { max-width: 760px; margin: 0 auto; padding: 0 16px calc(28px + env(safe-area-inset-bottom)); min-width: 0; }
+
+/* ── 수험표 헤더 ───────────────────────────── */
+.ticket {
+  margin-top: 18px;
+  border: 1.5px solid var(--ink);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.ticket-strip {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 7px 14px;
+  background: var(--ink); color: var(--paper-2);
+  font-size: 12px; letter-spacing: .14em;
+}
+.ticket-strip b { font-weight: 700; letter-spacing: .18em; }
+.ticket-body { padding: 18px 16px 16px; }
+.ticket h1 {
+  margin: 0 0 6px;
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: clamp(24px, 6.4vw, 32px);
+  line-height: 1.28;
+  letter-spacing: -.01em;
+}
+.ticket h1 .u-force { color: var(--c-force); }
+.ticket h1 .u-heat { color: var(--c-heat); }
+.ticket .sub { margin: 0 0 12px; color: var(--ink-2); font-size: 13.5px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card-2);
+  color: var(--ink-2);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.chip b { color: var(--ink); font-weight: 700; }
+
+/* ── 성적 요약 ───────────────────────────── */
+.summary { margin-top: 14px; display: grid; grid-template-columns: 1fr; gap: 12px; min-width: 0; }
+@media (min-width: 640px) { .summary { grid-template-columns: 300px 1fr; align-items: stretch; } }
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  padding: 14px 16px;
+  min-width: 0;
+}
+.overall-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.overall-top h2 { margin: 0; font-size: 13px; font-weight: 700; color: var(--ink-2); letter-spacing: .06em; }
+.overall-rate { font-family: var(--font-title); font-size: 34px; font-weight: 800; line-height: 1; }
+.overall-rate small { font-size: 16px; font-weight: 700; color: var(--ink-3); }
+.bar { margin-top: 10px; height: 10px; border-radius: 999px; background: var(--card-2); border: 1px solid var(--line); overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, var(--c-force), var(--c-heat)); transition: width .4s ease; }
+.overall-nums { margin-top: 10px; display: flex; gap: 14px; font-size: 12.5px; color: var(--ink-2); flex-wrap: wrap; }
+.overall-nums b { color: var(--ink); font-size: 14px; }
+
+.rate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.rate-cell {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card-2);
+  padding: 8px 10px;
+  min-width: 0;
+}
+.rate-cell .rc-head { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--ink-2); }
+.rc-dot { width: 8px; height: 8px; border-radius: 3px; flex: none; }
+.rate-cell .rc-rate { font-family: var(--font-title); font-size: 20px; font-weight: 800; margin-top: 2px; }
+.rate-cell .rc-nums { font-size: 11px; color: var(--ink-3); }
+
+/* ── 필터 스티키 바 ─────────────────────────── */
+.filterbar {
+  position: sticky; top: 0; z-index: 30;
+  margin-top: 16px;
+  padding: 8px 0 10px;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.frow { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.frow + .frow { margin-top: 6px; }
+.frow .frow-label { flex: none; font-size: 11px; font-weight: 700; color: var(--ink-3); letter-spacing: .08em; width: 34px; }
+.fscroll { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.fscroll::-webkit-scrollbar { display: none; }
+.fchip {
+  flex: none;
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink-2);
+  font-size: 13px; font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.fchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper-2); }
+.fchip .cnt { font-size: 11px; opacity: .75; font-weight: 500; }
+.wrongbtn {
+  margin-top: 8px;
+  width: 100%;
+  display: flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 8px 12px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: inherit; font-size: 13px; font-weight: 700;
+  cursor: pointer;
+}
+.wrongbtn[aria-pressed="true"] { border-style: solid; border-color: var(--no); color: var(--no); background: var(--no-soft); }
+.wrongbtn .badge {
+  min-width: 20px; height: 20px; padding: 0 6px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 999px; background: var(--no); color: #fff;
+  font-size: 11.5px; font-weight: 800;
+}
+.wrongbtn:disabled { opacity: .45; cursor: default; }
+
+/* ── 목록 머리글 ───────────────────────────── */
+.listhead { margin: 18px 2px 10px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.listhead h2 { margin: 0; font-size: 16px; font-weight: 800; }
+.listhead .lh-cnt { font-size: 12.5px; color: var(--ink-3); }
+
+/* ── 문항 카드 ───────────────────────────── */
+.q-card {
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--qc, var(--ink-3));
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  padding: 14px 14px 12px;
+  margin-bottom: 12px;
+  min-width: 0;
+}
+.q-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.q-no { font-family: var(--font-title); font-weight: 800; font-size: 14px; padding: 1px 8px; border-radius: 6px; background: var(--qc, var(--ink-3)); color: #fff; }
+.q-topic { font-size: 11.5px; color: var(--ink-2); }
+.q-diff { margin-left: auto; font-size: 11px; font-weight: 800; padding: 1.5px 8px; border-radius: 999px; }
+.q-diff.basic { background: var(--c-basic-soft); color: var(--c-basic); }
+.q-diff.adv { background: var(--c-adv-soft); color: var(--c-adv); }
+.q-result { margin-left: 6px; font-size: 11px; font-weight: 800; padding: 1.5px 8px; border-radius: 999px; }
+.q-result.ok { background: var(--ok-soft); color: var(--ok); }
+.q-result.no { background: var(--no-soft); color: var(--no); }
+.q-result.fixed { background: var(--ok-soft); color: var(--ok); }
+.q-text { margin: 0 0 4px; font-size: 15.5px; font-weight: 600; }
+.q-text .sm, .choice .txt .sm { font-size: 13px; }
+.q-fig { margin: 10px 0 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper-2); padding: 8px; }
+.q-fig svg { display: block; width: 100%; height: auto; }
+
+.choices { margin-top: 8px; display: grid; gap: 7px; }
+.choice {
+  display: flex; align-items: flex-start; gap: 9px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper-2);
+  color: var(--ink);
+  font-family: inherit; font-size: 14.5px; line-height: 1.5;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+  min-width: 0;
+}
+.choice .mark { flex: none; font-weight: 800; color: var(--ink-3); }
+.choice .txt { min-width: 0; overflow-wrap: break-word; }
+.choice .flag { margin-left: auto; flex: none; font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 999px; }
+.choice:active { border-color: var(--ink-3); }
+.choice.is-correct { border-color: var(--ok); background: var(--ok-soft); }
+.choice.is-correct .mark, .choice.is-correct .flag { color: var(--ok); }
+.choice.is-correct .flag { background: var(--ok); color: #fff; }
+.choice.is-wrong { border-color: var(--no); background: var(--no-soft); }
+.choice.is-wrong .mark, .choice.is-wrong .flag { color: var(--no); }
+.choice.is-wrong .flag { background: var(--no); color: #fff; }
+.choice.is-dim { opacity: .55; }
+
+.explain { margin-top: 10px; border-top: 1px dashed var(--line-strong); padding-top: 10px; display: grid; gap: 8px; }
+.explain-note { margin: 0; font-size: 13px; color: var(--no); font-weight: 600; }
+.ex { border-radius: 10px; padding: 9px 12px; font-size: 13.5px; }
+.ex h4 { margin: 0 0 3px; font-size: 12px; letter-spacing: .05em; }
+.ex p { margin: 0; }
+.ex.why { background: var(--ok-soft); color: var(--ink); }
+.ex.why h4 { color: var(--ok); }
+.ex.trap { background: var(--no-soft); color: var(--ink); }
+.ex.trap h4 { color: var(--no); }
+.ex.key { background: var(--amber-soft); color: var(--ink); }
+.ex.key h4 { color: var(--amber); }
+
+.empty {
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 14px;
+  background: var(--card);
+  padding: 34px 18px;
+  text-align: center;
+}
+.empty .empty-ico { font-size: 30px; }
+.empty h3 { margin: 8px 0 4px; font-size: 16px; }
+.empty p { margin: 0; color: var(--ink-2); font-size: 13.5px; }
+
+/* ── 하단 ───────────────────────────── */
+.foot { margin-top: 22px; }
+.more-link {
+  display: flex; align-items: center; gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  padding: 13px 15px;
+  color: inherit; text-decoration: none;
+}
+.more-ico { font-size: 20px; }
+.more-body { min-width: 0; }
+.more-body b { display: block; font-size: 14px; }
+.more-body small { color: var(--ink-3); font-size: 12px; }
+.more-arrow { margin-left: auto; color: var(--ink-3); font-size: 20px; }
+.src { margin: 14px 4px 0; color: var(--ink-3); font-size: 11.5px; line-height: 1.65; }
+.reset-wrap { margin: 14px 0 0; text-align: center; }
+.reset-btn {
+  border: none; background: none; color: var(--ink-3);
+  font-family: inherit; font-size: 12.5px; text-decoration: underline;
+  cursor: pointer; padding: 6px 10px;
+}
+.reset-confirm {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 6px; padding: 7px 10px;
+  border: 1px solid var(--line-strong); border-radius: 10px;
+  background: var(--card); font-size: 12.5px;
+}
+.reset-confirm button { font-family: inherit; font-size: 12.5px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--paper-2); padding: 4px 10px; cursor: pointer; }
+.reset-confirm .reset-yes { background: var(--no); border-color: var(--no); color: #fff; font-weight: 700; }
+.reset-done { color: var(--ok); font-size: 12.5px; font-weight: 700; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header class="ticket">
+    <div class="ticket-strip">
+      <b>모의 입학시험 · 과학</b>
+      <span>수험번호 2026-중1</span>
+    </div>
+    <div class="ticket-body">
+      <h1><span class="u-force">힘의 작용</span> · <span class="u-heat">열</span> 입학시험 대비</h1>
+      <p class="sub">뿌리깊은나무 입학시험 스타일 — 기본 개념 확실히 + 그래프·계산·응용 심화까지. 동아출판 《중학교 과학 1》(김호련, 2022 개정) 범위</p>
+      <div class="chips">
+        <span class="chip"><b>30문항</b> 4지선다</span>
+        <span class="chip">기본 <b>16</b> · 심화 <b>14</b></span>
+        <span class="chip">즉시 채점 + 단계 해설</span>
+        <span class="chip">오답 다시 풀기</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="summary" aria-label="학습 현황 요약">
+    <div class="panel">
+      <div class="overall-top">
+        <h2>전체 정답률</h2>
+        <p class="overall-rate"><span id="rateNum">0</span><small>%</small></p>
+      </div>
+      <div class="bar"><i id="barFill"></i></div>
+      <div class="overall-nums">
+        <div>정답 <b id="numCorrect">0</b></div>
+        <div>오답 <b id="numWrong">0</b></div>
+        <div>진행 <b id="numSolved">0/30</b></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="overall-top"><h2>단원·난이도별 정답률</h2></div>
+      <div class="rate-grid" id="rateGrid" style="margin-top:10px"></div>
+    </div>
+  </section>
+
+  <nav class="filterbar" aria-label="문항 필터">
+    <div class="frow">
+      <span class="frow-label">단원</span>
+      <div class="fscroll" id="unitChips" role="group" aria-label="단원 선택"></div>
+    </div>
+    <div class="frow">
+      <span class="frow-label">난이도</span>
+      <div class="fscroll" id="diffChips" role="group" aria-label="난이도 선택"></div>
+    </div>
+    <button type="button" class="wrongbtn" id="wrongToggle" aria-pressed="false" disabled>
+      <span>오답만 다시 풀기</span>
+      <span class="badge" id="wrongBadge">0</span>
+    </button>
+  </nav>
+
+  <div class="listhead">
+    <h2 id="listTitle">전체 문항</h2>
+    <span class="lh-cnt" id="listCount"></span>
+  </div>
+
+  <main id="qList"></main>
+
+  <footer class="foot">
+    <a class="more-link" href="prompt:열·힘의 작용 입학시험 대비 문제집에서 틀린 유형 문제 더 만들어 줘">
+      <span class="more-ico" aria-hidden="true">✏️</span>
+      <span class="more-body">
+        <b>틀린 유형 문제 더 만들어 줘</b>
+        <small>누르면 Pickle에게 보낼 요청 문구가 담긴 시트가 열려요</small>
+      </span>
+      <span class="more-arrow" aria-hidden="true">›</span>
+    </a>
+    <p class="src">범위: <b>동아출판 《중학교 과학 1》(김호련 외, 2022 개정 교육과정)</b> Ⅲ. 열(열의 이동·비열과 열팽창) / Ⅴ. 힘의 작용(여러 가지 힘·힘과 운동). 문제 유형은 과학 전문학원 입학시험의 기본 개념 + 그래프·계산·응용 심화 스타일을 따랐어요.</p>
+    <div class="reset-wrap">
+      <button type="button" class="reset-btn" id="resetBtn">학습 기록 지우기</button>
+      <div class="reset-confirm" id="resetConfirm" hidden>
+        <span>모든 풀이 기록을 지울까요?</span>
+        <button type="button" class="reset-yes" id="resetYes">지우기</button>
+        <button type="button" class="reset-no" id="resetNo">취소</button>
+      </div>
+      <span class="reset-done" id="resetDone" hidden>기록을 지웠어요</span>
+    </div>
+  </footer>
+
+  <div id="live" class="sr-only" aria-live="polite"></div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var MARKS = ["①", "②", "③", "④"];
+  var PREFIX = "ppuri_sci1_q_";
+  var UNITS = {
+    force: { label: "🧲 힘의 작용", color: "var(--c-force)", soft: "var(--c-force-soft)" },
+    heat:  { label: "🌡️ 열",       color: "var(--c-heat)",  soft: "var(--c-heat-soft)" }
+  };
+  var DIFFS = {
+    basic: { label: "기본", cls: "basic" },
+    adv:   { label: "심화", cls: "adv" }
+  };
+
+  /* ── 그림 (인라인 SVG) ─────────────────────── */
+  function svgWrap(vb, body, role) {
+    return '<svg viewBox="' + vb + '" xmlns="http://www.w3.org/2000/svg" role="img" ' + (role ? 'aria-label="' + role + '"' : "") + ' font-family="Pretendard, -apple-system, sans-serif">' + body + "</svg>";
+  }
+  var ST = 'fill="none" stroke="var(--ink)" stroke-width="2"';
+  var ARROW = function (x1, y1, x2, y2, color, w) {
+    var ang = Math.atan2(y2 - y1, x2 - x1), ah = 8, rad = 26 * Math.PI / 180;
+    return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + (color || "var(--ink)") + '" stroke-width="' + (w || 2.4) + '" stroke-linecap="round"/>' +
+      '<line x1="' + x2 + '" y1="' + y2 + '" x2="' + (x2 - ah * Math.cos(ang - rad)) + '" y2="' + (y2 - ah * Math.sin(ang - rad)) + '" stroke="' + (color || "var(--ink)") + '" stroke-width="' + (w || 2.4) + '" stroke-linecap="round"/>' +
+      '<line x1="' + x2 + '" y1="' + y2 + '" x2="' + (x2 - ah * Math.cos(ang + rad)) + '" y2="' + (y2 - ah * Math.sin(ang + rad)) + '" stroke="' + (color || "var(--ink)") + '" stroke-width="' + (w || 2.4) + '" stroke-linecap="round"/>';
+  };
+  var TXT = function (x, y, s, size, fill, anchor) {
+    return '<text x="' + x + '" y="' + y + '" font-size="' + (size || 12) + '" fill="' + (fill || "var(--ink)") + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>";
+  };
+
+  var FIGS = {
+    /* 물체를 오른쪽으로 미는 힘 + 마찰력 */
+    push: function () {
+      return svgWrap("0 0 320 120",
+        '<line x1="20" y1="92" x2="300" y2="92" stroke="var(--ink)" stroke-width="2.5"/>' +
+        '<line x1="30" y1="86" x2="38" y2="92" stroke="var(--ink)" stroke-width="1.4"/>' +
+        '<line x1="60" y1="86" x2="68" y2="92" stroke="var(--ink)" stroke-width="1.4"/>' +
+        '<rect x="130" y="52" width="70" height="40" rx="4" fill="var(--card-2)" stroke="var(--ink)" stroke-width="2"/>' +
+        ARROW(70, 72, 124, 72, "var(--c-force)", 3) + TXT(88, 60, "10 N", 13, "var(--c-force)") +
+        ARROW(200, 112, 150, 112, "var(--c-heat)", 3) + TXT(176, 104, "마찰력", 12, "var(--c-heat)") +
+        TXT(165, 42, "바닥 위 물체를 오른쪽으로 밀기", 11.5, "var(--ink-2)"), "물체를 밀 때 마찰력 방향 그림");
+    },
+    /* 용수철 늘어난 길이 - 추 무게 그래프 */
+    springGraph: function () {
+      var b = '<line x1="46" y1="150" x2="290" y2="150" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="46" y1="150" x2="46" y2="20" stroke="var(--ink)" stroke-width="2"/>';
+      for (var i = 1; i <= 4; i++) {
+        b += '<line x1="' + (46 + i * 50) + '" y1="150" x2="' + (46 + i * 50) + '" y2="155" stroke="var(--ink)" stroke-width="1.5"/>' + TXT(46 + i * 50, 168, i, 11, "var(--ink-2)");
+      }
+      for (var j = 0; j <= 3; j++) {
+        b += '<line x1="41" y1="' + (150 - j * 40) + '" x2="46" y2="' + (150 - j * 40) + '" stroke="var(--ink)" stroke-width="1.5"/>' + TXT(36, 154 - j * 40, j * 4, 11, "var(--ink-2)", "end");
+      }
+      b += '<line x1="46" y1="150" x2="246" y2="30" stroke="var(--c-force)" stroke-width="2.6"/>';
+      [[1, 3], [2, 6], [3, 9]].forEach(function (p) {
+        var x = 46 + p[0] * 50, y = 150 - p[1] * 10;
+        b += '<circle cx="' + x + '" cy="' + y + '" r="4" fill="var(--c-force)"/>';
+      });
+      b += '<line x1="246" y1="30" x2="246" y2="150" stroke="var(--ink-3)" stroke-width="1.2" stroke-dasharray="4 3"/>' +
+        '<circle cx="246" cy="30" r="4" fill="none" stroke="var(--c-force)" stroke-width="2"/>' +
+        TXT(96, 14, "용수철의 늘어난 길이 (cm)", 12, "var(--ink)", "start") +
+        TXT(292, 166, "추의 무게 (N)", 12, "var(--ink)", "end");
+      return svgWrap("0 0 320 180", b, "추 무게와 용수철 늘어난 길이 그래프");
+    },
+    /* 수평면 vs 빗면 마찰력 실험 */
+    ramp: function () {
+      var b = TXT(80, 18, "(가) 수평면", 12, "var(--ink)") +
+        '<line x1="24" y1="76" x2="140" y2="76" stroke="var(--ink)" stroke-width="2.5"/>' +
+        '<rect x="52" y="56" width="44" height="20" rx="3" fill="var(--card-2)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        '<rect x="100" y="42" width="10" height="30" rx="2" fill="var(--card-2)" stroke="var(--ink)" stroke-width="1.6"/>' +
+        '<line x1="105" y1="30" x2="105" y2="42" stroke="var(--ink)" stroke-width="1.4"/>' +
+        TXT(116, 52, "3 N", 12, "var(--c-force)", "start") +
+        ARROW(36, 66, 50, 66, "var(--c-heat)", 2.2);
+      b += TXT(242, 18, "(나) 빗면", 12, "var(--ink)") +
+        '<line x1="186" y1="88" x2="298" y2="40" stroke="var(--ink)" stroke-width="2.5"/>' +
+        '<g transform="rotate(-22.9 242 60)"><rect x="220" y="50" width="44" height="20" rx="3" fill="var(--card-2)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        '<rect x="236" y="28" width="10" height="22" rx="2" fill="var(--card-2)" stroke="var(--ink)" stroke-width="1.6"/>' +
+        '<line x1="241" y1="16" x2="241" y2="28" stroke="var(--ink)" stroke-width="1.4"/></g>' +
+        TXT(272, 30, "2 N", 12, "var(--c-force)", "start") +
+        TXT(160, 108, "같은 물체, 같은 나무판, 천천히 등속으로 당김", 11, "var(--ink-2)");
+      return svgWrap("0 0 320 120", b, "수평면과 빗면에서 스프링첫눈으로 당기는 실험 그림");
+    },
+    /* 용수철저울 + 물에 잠긴 공 */
+    buoyScale: function () {
+      var b = TXT(70, 16, "(가) 공기 중", 12, "var(--ink)") +
+        '<line x1="40" y1="24" x2="100" y2="24" stroke="var(--ink)" stroke-width="2.4"/>' +
+        '<line x1="48" y1="24" x2="42" y2="30" stroke="var(--ink)" stroke-width="1.2"/>' +
+        '<line x1="62" y1="24" x2="56" y2="30" stroke="var(--ink)" stroke-width="1.2"/>' +
+        '<line x1="70" y1="24" x2="70" y2="44" stroke="var(--ink)" stroke-width="1.6"/>' +
+        '<circle cx="70" cy="58" r="14" fill="var(--c-force-soft)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        TXT(90, 40, "100 g", 12.5, "var(--c-force)", "start");
+      b += TXT(242, 16, "(나) 물속", 12, "var(--ink)") +
+        '<line x1="212" y1="24" x2="272" y2="24" stroke="var(--ink)" stroke-width="2.4"/>' +
+        '<line x1="220" y1="24" x2="214" y2="30" stroke="var(--ink)" stroke-width="1.2"/>' +
+        '<line x1="234" y1="24" x2="228" y2="30" stroke="var(--ink)" stroke-width="1.2"/>' +
+        '<line x1="242" y1="24" x2="242" y2="46" stroke="var(--ink)" stroke-width="1.6"/>' +
+        '<path d="M206 52 L206 100 Q206 106 212 106 L272 106 Q278 106 278 100 L278 52" fill="var(--c-force-soft)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        '<line x1="206" y1="58" x2="278" y2="58" stroke="var(--ink-3)" stroke-width="1" stroke-dasharray="3 3"/>' +
+        '<circle cx="242" cy="80" r="14" fill="var(--card)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        ARROW(266, 88, 266, 66, "var(--c-heat)", 2.2) +
+        TXT(278, 80, "부력", 11.5, "var(--c-heat)", "start") +
+        TXT(254, 40, "80 g", 12.5, "var(--c-force)", "start") +
+        TXT(160, 124, "같은 공을 용수철저울에 매달아 측정", 11, "var(--ink-2)");
+      return svgWrap("0 0 320 134", b, "공기 중과 물속에서 용수철저울 눈금 비교 그림");
+    },
+    /* 부력 방향 기본 그림 */
+    buoyDir: function () {
+      var b = '<path d="M30 34 L290 34 L278 96 Q160 110 42 96 Z" fill="var(--c-force-soft)" stroke="var(--ink)" stroke-width="2"/>' +
+        '<circle cx="100" cy="38" r="16" fill="var(--card)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        ARROW(100, 50, 100, 22, "var(--c-heat)", 2.4) + TXT(118, 26, "부력", 12, "var(--c-heat)", "start") +
+        '<circle cx="220" cy="66" r="16" fill="var(--card)" stroke="var(--ink)" stroke-width="1.8"/>' +
+        ARROW(220, 62, 220, 34, "var(--c-heat)", 2.4) + TXT(238, 38, "부력", 12, "var(--c-heat)", "start") +
+        TXT(160, 116, "뜨는 공(왼쪽)과 가라앉은 공(오른쪽)", 11, "var(--ink-2)");
+      return svgWrap("0 0 320 128", b, "물속 물체가 받는 부력 방향 그림");
+    },
+    /* 세 힘의 합력 */
+    forces3: function () {
+      var b = '<line x1="30" y1="70" x2="290" y2="70" stroke="var(--ink-3)" stroke-width="1.2" stroke-dasharray="5 4"/>' +
+        '<rect x="140" y="50" width="46" height="40" rx="4" fill="var(--card-2)" stroke="var(--ink)" stroke-width="2"/>' +
+        ARROW(186, 60, 282, 60, "var(--c-force)", 3.2) + TXT(234, 50, "F₁ = 15 N", 12.5, "var(--c-force)") +
+        ARROW(140, 80, 78, 80, "var(--c-heat)", 3) + TXT(100, 100, "F₂ = 6 N", 12.5, "var(--c-heat)") +
+        ARROW(140, 92, 104, 92, "var(--c-heat)", 3) + TXT(126, 114, "F₃ = 4 N", 12.5, "var(--c-heat)");
+      return svgWrap("0 0 320 124", b, "한 직선 위에 작용하는 세 힘 그림");
+    },
+    /* 보온병 단면 */
+    thermos: function () {
+      var b =
+        '<path d="M110 40 h60 v10 l8 8 v52 q0 8 -8 8 h-60 q-8 0 -8 -8 v-52 l8 -8 Z" fill="var(--card-2)" stroke="var(--ink)" stroke-width="2"/>' +
+        '<path d="M124 26 h32 v16 h-32 Z" fill="var(--amber-soft)" stroke="var(--ink)" stroke-width="2"/>' +
+        '<rect x="102" y="58" width="6" height="52" fill="var(--c-force-soft)" stroke="var(--ink)" stroke-width="1.4"/>' +
+        '<rect x="172" y="58" width="6" height="52" fill="var(--c-force-soft)" stroke="var(--ink)" stroke-width="1.4"/>' +
+        '<rect x="108" y="58" width="64" height="52" fill="var(--c-heat-soft)" stroke="none"/>' +
+        '<line x1="120" y1="58" x2="160" y2="58" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="3 3"/>' +
+        '<line x1="120" y1="110" x2="160" y2="110" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="3 3"/>' +
+        '<line x1="196" y1="34" x2="150" y2="30" stroke="var(--ink-3)" stroke-width="1"/>' + TXT(200, 32, "마개", 11.5, "var(--ink)", "start") +
+        '<line x1="200" y1="66" x2="182" y2="66" stroke="var(--ink-3)" stroke-width="1"/>' + TXT(204, 70, "은도금된 벽", 11.5, "var(--ink)", "start") +
+        '<line x1="200" y1="92" x2="170" y2="92" stroke="var(--ink-3)" stroke-width="1"/>' + TXT(204, 96, "진공(이중 벽 사이)", 11.5, "var(--ink)", "start") +
+        TXT(140, 88, "뜨거운 물", 11.5, "var(--ink-2)") +
+        TXT(160, 128, "보온병의 구조", 11, "var(--ink-2)");
+      return svgWrap("0 0 320 140", b, "보온병 단면 그림");
+    },
+    /* 열평형 온도-시간 그래프 */
+    eqGraph: function () {
+      var b = '<line x1="46" y1="140" x2="290" y2="140" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="46" y1="140" x2="46" y2="20" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="46" y1="60" x2="290" y2="60" stroke="var(--ink-3)" stroke-width="1.3" stroke-dasharray="5 4"/>' +
+        TXT(292, 64, "50°C", 11.5, "var(--ink-2)", "end") +
+        '<path d="M46 30 C 130 40, 200 58, 290 60" fill="none" stroke="var(--c-heat)" stroke-width="2.6"/>' +
+        '<path d="M46 122 C 130 112, 200 62, 290 60" fill="none" stroke="var(--c-force)" stroke-width="2.6"/>' +
+        TXT(66, 26, "A (뜨거운 물)", 12, "var(--c-heat)", "start") +
+        TXT(66, 132, "B (찬물)", 12, "var(--c-force)", "start") +
+        TXT(96, 158, "온도 (°C)", 12, "var(--ink-2)") + TXT(300, 150, "시간 (분)", 12, "var(--ink-2)", "end") +
+        TXT(240, 48, "최종 온도", 11, "var(--ink-3)");
+      return svgWrap("0 0 320 168", b, "두 물을 섞었을 때 온도-시간 그래프");
+    },
+    /* 같은 열원으로 가열 비교 */
+    heatCompare: function () {
+      function beaker(x, name, dt) {
+        return '<rect x="' + x + '" y="42" width="52" height="46" rx="4" fill="var(--card-2)" stroke="var(--ink)" stroke-width="2"/>' +
+          '<rect x="' + (x + 4) + '" y="56" width="44" height="30" fill="var(--c-heat-soft)"/>' +
+          '<rect x="' + (x + 40) + '" y="20" width="6" height="34" fill="var(--card-2)" stroke="var(--ink)" stroke-width="1.4"/>' +
+          '<line x1="' + (x + 43) + '" y1="20" x2="' + (x + 43) + '" y2="24" stroke="var(--c-heat)" stroke-width="2"/>' +
+          TXT(x + 26, 16, name, 12.5, "var(--ink)") +
+          TXT(x + 26, 108, dt, 12, "var(--c-heat)") +
+          '<path d="M' + (x + 10) + ' 118 q4 -6 8 0 t8 0 t8 0 t8 0 t8 0" fill="none" stroke="var(--c-heat)" stroke-width="1.8"/>';
+      }
+      var b = beaker(38, "물 100 g", "온도 8°C 상승") + beaker(186, "기름 100 g", "온도 24°C 상승") +
+        TXT(160, 140, "같은 알코올램프로 같은 시간(5분) 가열", 11, "var(--ink-2)");
+      return svgWrap("0 0 320 152", b, "같은 열원으로 물과 기름을 가열하는 실험 그림");
+    },
+    /* 두 물질 가열 그래프 */
+    heatGraph2: function () {
+      var b = '<line x1="46" y1="140" x2="290" y2="140" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="46" y1="140" x2="46" y2="20" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="46" y1="120" x2="290" y2="120" stroke="var(--ink-3)" stroke-width="1.2" stroke-dasharray="5 4"/>' +
+        TXT(40, 124, "20", 11, "var(--ink-2)", "end") +
+        '<line x1="170" y1="140" x2="170" y2="24" stroke="var(--ink-3)" stroke-width="1.2" stroke-dasharray="5 4"/>' +
+        TXT(176, 30, "5분", 11, "var(--ink-2)", "start") +
+        '<line x1="46" y1="120" x2="170" y2="96" stroke="var(--c-force)" stroke-width="2.6"/>' +
+        '<line x1="46" y1="120" x2="170" y2="40" stroke="var(--c-heat)" stroke-width="2.6"/>' +
+        '<line x1="170" y1="96" x2="170" y2="140" stroke="var(--c-force)" stroke-width="1.2" stroke-dasharray="4 3"/>' +
+        '<line x1="170" y1="40" x2="170" y2="140" stroke="var(--c-heat)" stroke-width="1.2" stroke-dasharray="4 3"/>' +
+        TXT(178, 102, "A", 13, "var(--c-force)", "start") + TXT(178, 58, "B", 13, "var(--c-heat)", "start") +
+        TXT(96, 158, "온도 (°C)", 12, "var(--ink-2)") + TXT(300, 150, "가열 시간 (분)", 12, "var(--ink-2)", "end") +
+        TXT(160, 14, "같은 질량 · 같은 열원 · 시작 온도 20°C", 11, "var(--ink-2)");
+      return svgWrap("0 0 320 168", b, "두 물질을 가열했을 때 온도-시간 그래프");
+    },
+    /* 바이메탈 */
+    bimetal: function () {
+      var b = TXT(80, 20, "(가) 상온", 12, "var(--ink)") +
+        '<rect x="34" y="36" width="100" height="9" fill="var(--c-heat-soft)" stroke="var(--ink)" stroke-width="1.6"/>' +
+        '<rect x="34" y="45" width="100" height="9" fill="var(--c-force-soft)" stroke="var(--ink)" stroke-width="1.6"/>' +
+        TXT(84, 32, "황동(팽창 큼)", 10.5, "var(--ink-2)") + TXT(84, 66, "쇠(팽창 작음)", 10.5, "var(--ink-2)");
+      b += TXT(242, 20, "(나) 가열했을 때", 12, "var(--ink)") +
+        '<path d="M192 62 Q242 22 292 62" fill="none" stroke="var(--ink)" stroke-width="0"/>' +
+        '<path d="M192 58 Q242 18 292 58" fill="none" stroke="var(--c-heat)" stroke-width="9" stroke-linecap="round" opacity="0.35"/>' +
+        '<path d="M192 58 Q242 18 292 58" fill="none" stroke="var(--ink)" stroke-width="1.4"/>' +
+        ARROW(242, 96, 242, 76, "var(--c-heat)", 2.4) + TXT(252, 92, "가열", 11.5, "var(--c-heat)", "start");
+      return svgWrap("0 0 320 110", b, "바이메탈이 가열될 때 휘는 방향 그림");
+    }
+  };
+
+  /* ── 문항 데이터 ──────────────────────────── */
+  var QUESTIONS = [
+    /* ═══ 힘의 작용 · 기본 ═══ */
+    {
+      id: 1, unit: "force", diff: "basic", topic: "힘의 표현",
+      q: "힘의 세 요소와 힘을 화살표로 나타내는 방법에 대한 설명으로 옳은 것은?",
+      choices: [
+        "힘의 방향은 화살표의 꼬리가 향하는 쪽이다.",
+        "힘의 작용점은 물체의 무게중심으로 정해져 있다.",
+        "화살표의 길이나 굵기로 힘의 크기를 나타낸다.",
+        "힘의 세 요소는 크기, 방향, 질량이다."
+      ],
+      answer: 2,
+      why: "힘은 크기·방향·작용점의 세 요소로 나타내고, 화살표에서는 길이(또는 굵기)가 크기, 화살촉이 향하는 방향이 방향, 화살표의 꼬리가 작용점을 나타내요.",
+      trap: "방향은 화살촉이 향하는 쪽이고 작용점은 힘이 닿는 접점이에요. '무게중심' 같은 익숙한 말이 붙으면 그럴듯해 보이지만 힘의 표현과는 무관해요.",
+      key: "힘의 3요소 = 크기 · 방향 · 작용점"
+    },
+    {
+      id: 2, unit: "force", diff: "basic", topic: "중력과 질량·무게",
+      q: "지구에서 질량이 60 kg인 사람이 달에 갔을 때에 대한 설명으로 옳은 것은? <span class='sm'>(달에서의 중력가속도는 지구의 1/6)</span>",
+      choices: [
+        "질량은 60 kg, 무게는 지구에서의 1/6이 된다.",
+        "질량과 무게 모두 지구에서의 1/6이 된다.",
+        "질량은 10 kg, 무게는 변하지 않는다.",
+        "질량과 무게 모두 변하지 않는다."
+      ],
+      answer: 0,
+      why: "질량은 물체가 가진 물질의 양이라는 물체 고유의 값이라 장소와 관계없이 60 kg 그대로예요. 무게는 중력의 크기라서, 달에서는 중력이 지구의 1/6이므로 무게도 지구에서의 1/6이 돼요.",
+      trap: "질량과 무게를 같은 것으로 보면 ②·③에 끌리기 쉬워요. 질량은 절대 변하지 않고, 무게(mg)만 장소에 따라 변해요.",
+      key: "무게(N) = 질량(kg) × 중력가속도 g"
+    },
+    {
+      id: 3, unit: "force", diff: "basic", topic: "중력 계산",
+      q: "질량이 5 kg인 물체에 작용하는 중력의 크기는? <span class='sm'>(g = 9.8 N/kg)</span>",
+      choices: ["4.9 N", "14.8 N", "49 N", "98 N"],
+      answer: 2,
+      why: "중력의 크기 = 질량 × 중력가속도 = 5 kg × 9.8 N/kg = 49 N이에요.",
+      trap: "9.8을 그냥 곱하지 않고 더하거나(14.8), 소수점 자릿수를 틀리면 4.9가 나와요. 단위를 확인하고 W = mg 공식으로 계산하세요.",
+      key: "중력(N) = 질량(kg) × g (9.8 N/kg)"
+    },
+    {
+      id: 4, unit: "force", diff: "basic", topic: "탄성력",
+      q: "자연 길이가 10 cm인 용수철에 추를 달았더니 2 cm 늘어났다. 같은 용수철에 추 4개를 달면 용수철의 전체 길이는? <span class='sm'>(추 1개의 무게는 모두 같다)</span>",
+      choices: ["18 cm", "12 cm", "20 cm", "40 cm"],
+      answer: 0,
+      why: "용수철의 늘어난 길이는 추의 무게에 비례해요. 추 1개에 2 cm 늘어났으므로 추 4개에는 2 × 4 = 8 cm 늘어나고, 전체 길이는 자연 길이 10 cm + 8 cm = 18 cm예요.",
+      trap: "전체 길이(20 cm)와 늘어난 길이(8 cm)를 헷갈리지 마세요. 문제가 '전체 길이'를 물었는지 '늘어난 길이'를 물었는지 반드시 확인하세요.",
+      key: "추 무게 ∝ 늘어난 길이, 전체 길이 = 자연 길이 + 늘어난 길이"
+    },
+    {
+      id: 5, unit: "force", diff: "basic", topic: "마찰력", fig: "push",
+      q: "그림과 같이 바닥 위 물체를 오른쪽으로 밀고 있을 때, 바닥이 물체에 주는 마찰력의 방향은?",
+      choices: ["오른쪽", "위쪽", "아래쪽", "왼쪽"],
+      answer: 3,
+      why: "마찰력은 물체가 움직이려는(움직이는) 방향을 방해하는 힘으로, 항상 운동 방향의 반대 방향에 작용해요. 오른쪽으로 밀고 있으므로 마찰력은 왼쪽으로 작용해요.",
+      trap: "밀거나 당기는 힘의 방향과 반대라는 것은 같지만, 그 근거는 '운동하려는 방향을 방해해서'예요. 마찰력이 없으면 물체가 미끄러질 방향의 반대라고 기억하세요.",
+      key: "마찰력 방향 = 물체의 운동(미끄러지려는) 방향의 반대"
+    },
+    {
+      id: 6, unit: "force", diff: "basic", topic: "마찰력의 활용",
+      q: "마찰력을 <b>줄이는</b> 방법만을 <b>모두</b> 골라 옳은 것은?<br><span class='sm'>ㄱ. 자동차 바퀴에 깊은 홈을 파놓는다&nbsp;&nbsp;ㄴ. 미끄러운 바닥에 기름을 두른다&nbsp;&nbsp;ㄷ. 가방에 바퀴를 달아 운반한다&nbsp;&nbsp;ㄹ. 우천용 자동차 타이어에 홈이 닳아 없어지면 교체한다</span>",
+      choices: ["ㄱ, ㄴ", "ㄴ, ㄷ", "ㄷ, ㄹ", "ㄴ, ㄷ, ㄹ"],
+      answer: 1,
+      why: "ㄴ 기름을 두르고 ㄷ 바퀴를 다는 것은 접촉면의 마찰을 미끄럼 마찰에서 굴름 마찰로 바꾸어 마찰력을 줄여요. ㄱ과 ㄹ은 홈으로 빗물을 배수해 마찰력을 크게 하려는 방법이에요.",
+      trap: "자동차 타이어의 홈은 미끄러짐을 막기 위한 것, 즉 마찰력을 <b>크게</b> 하는 장치예요. '미끄럼 마찰 → 굴름 마찰'로 바꾸면 마찰력이 작아진다는 점을 기억하세요.",
+      key: "마찰력 줄이기 = 표면 매끄럽게 · 기름 · 바퀴(굴름 마찰)"
+    },
+    {
+      id: 7, unit: "force", diff: "basic", topic: "부력", fig: "buoyDir",
+      q: "그림과 같이 물에 뜬 공과 물에 가라앉은 공이 받는 부력에 대한 설명으로 옳은 것은?",
+      choices: [
+        "물에 가라앉은 공은 부력을 받지 않는다.",
+        "물에 뜬 공은 부력의 방향이 아래쪽이다.",
+        "두 공이 받는 부력의 방향은 모두 위쪽이다.",
+        "물에 뜬 공이 받는 부력은 중력보다 항상 작다."
+      ],
+      answer: 2,
+      why: "부력은 유체(물) 속에 있는 물체가 받는 힘으로, 물에 뜨거나 가라앉거나 관계없이 항상 위쪽으로 작용해요. 뜨는 공은 부력이 중력과 같고(평형), 가라앉는 공은 부력이 중력보다 작아요.",
+      trap: "가라앉는다고 부력이 없는 게 아니에요. 가라앉는 것은 부력이 중력보다 <b>작아서</b>예요. 또 뜨는 공은 부력 = 중력으로 평형 상태라는 점도 자주 물어요.",
+      key: "부력의 방향 = 항상 위쪽"
+    },
+    {
+      id: 8, unit: "force", diff: "basic", topic: "힘의 평형",
+      q: "한 물체에 작용하는 두 힘이 평형을 이루기 위한 조건으로 옳지 <b>않은</b> 것은?",
+      choices: [
+        "두 힘의 크기가 같아야 한다.",
+        "두 힘이 한 직선 위에 작용해야 한다.",
+        "두 힘의 방향이 같아야 한다.",
+        "두 힘의 방향이 서로 반대이고 크기가 같아야 한다."
+      ],
+      answer: 2,
+      why: "힘의 평형 조건은 ① 크기가 같다 ② 방향이 반대이다 ③ 한 직선 위에 작용한다의 세 가지예요. 방향이 같으면 합력이 0이 될 수 없어요.",
+      trap: "②처럼 절반만 맞는 보기가 함정이에요. '반대 방향'이라는 말이 빠진 조건, 또는 세 조건 중 하나가 빠진 조건은 평형이 아니에요.",
+      key: "힘의 평형 3조건: 크기 같음 · 방향 반대 · 한 직선 위"
+    },
+
+    /* ═══ 힘의 작용 · 심화 ═══ */
+    {
+      id: 9, unit: "force", diff: "adv", topic: "용수철 그래프 해석", fig: "springGraph",
+      q: "용수철에 추를 달아 늘어난 길이를 측정한 결과를 그래프로 나타냈다. 그래프에 대한 해석으로 옳은 것은?",
+      choices: [
+        "추의 무게와 늘어난 길이는 반비례한다.",
+        "추의 무게가 4 N일 때 용수철의 전체 길이는 12 cm이다.",
+        "추의 무게가 1 N 커질 때마다 용수철은 3 cm씩 늘어난다.",
+        "추가 없을 때 용수철의 자연 길이는 12 cm이다."
+      ],
+      answer: 2,
+      why: "그래프가 원점을 지나는 직선이므로 늘어난 길이는 추의 무게에 <b>비례</b>해요. 1 N당 3 cm씩 늘어나므로(3 cm/N), 4 N이면 늘어난 길이는 12 cm이지만 전체 길이가 12 cm가 되려면 자연 길이가 0 cm여야 하므로 ②는 틀려요.",
+      trap: "그래프가 '늘어난 길이'라는 점이 핵심이에요. 만약 그래프가 '전체 길이'였다면 y절편이 자연 길이가 되는 직선이어야 해요. 추 무게 0일 때 값 0 → 원점 지나는 직선 = 비례 관계.",
+      key: "원점을 지나는 직선 그래프 = 비례 관계"
+    },
+    {
+      id: 10, unit: "force", diff: "adv", topic: "용수철저울 눈금",
+      q: "자연 길이가 8 cm인 용수철에 추 2개를 달았더니 4 cm 늘어났다. 추 5개를 달았을 때 용수철 끝의 위치(전체 길이)는? <span class='sm'>(추의 무게는 모두 같다)</span>",
+      choices: ["10 cm", "14 cm", "20 cm", "18 cm"],
+      answer: 3,
+      why: "추 2개에 4 cm 늘어났으므로 추 1개당 2 cm씩 늘어나요. 추 5개면 2 × 5 = 10 cm 늘어나고, 전체 길이 = 자연 길이 8 cm + 10 cm = 18 cm예요.",
+      trap: "'늘어난 길이 10 cm'를 답으로 고르면 ③ 20 cm 같은 실수를 해요. 용수철저울에서 눈금은 용수철의 <b>끝이 실제로 위치한 곳</b>, 즉 자연 길이를 더한 값이에요.",
+      key: "1개당 늘어난 길이 = 늘어난 길이 ÷ 추 수, 끝 위치 = 자연 길이 + 누적 신장"
+    },
+    {
+      id: 11, unit: "force", diff: "adv", topic: "마찰력 실험 해석", fig: "ramp",
+      q: "같은 물체를 같은 나무판 위에서 스프링첫눈으로 천천히(등속) 당기며 첫눈의 눈금을 측정했다. 실험 결과에 대한 해석으로 옳은 것은?",
+      choices: [
+        "(가)에서 첫눈이 가리키는 3 N이 나무판과 물체 사이의 마찰력 크기이다.",
+        "(나) 빗면에서의 마찰력은 (가)보다 크다.",
+        "빗면의 기울기가 커질수록 마찰력은 커진다.",
+        "당기는 힘의 크기를 물체가 정지해 있을 때 측정해야 정확하다."
+      ],
+      answer: 0,
+      why: "천천히 등속으로 당기면 당기는 힘과 마찰력이 평형을 이루므로 첫눈의 눈금이 곧 마찰력의 크기예요. 빗면에서는 눈금이 2 N으로 더 작았고, 접촉면을 누르는 힘이 작아질수록 마찰력도 작아지므로 기울기가 클수록 마찰력은 작아져요.",
+      trap: "측정값 2 N과 3 N을 '저울 눈금'으로만 보고 마찰력과 연결하지 못하면 막혀요. 등속 운동(또는 정지)에서는 당기는 힘 = 마찰력이라는 평형 조건을 그대로 쓰면 돼요.",
+      key: "등속 당김 → 당기는 힘 = 마찰력 (힘의 평형)"
+    },
+    {
+      id: 12, unit: "force", diff: "adv", topic: "마찰력과 합력·운동",
+      q: "수평면 위 물체를 오른쪽으로 10 N의 힘으로 당겼더니 등속으로 움직였다. 같은 물체를 오른쪽으로 14 N의 힘으로 당기면 물체의 운동 상태는? <span class='sm'>(마찰력의 크기는 일정하다)</span>",
+      choices: [
+        "등속으로 계속 움직인다.",
+        "합력 4 N을 받아 점점 빨라진다.",
+        "합력 24 N을 받아 점점 빨라진다.",
+        "정지해 있는다."
+      ],
+      answer: 1,
+      why: "10 N으로 당겨 등속으로 움직였다는 것은 마찰력이 10 N이라는 뜻이에요(합력 0). 14 N으로 당기면 합력은 14 − 10 = 4 N(오른쪽)이 되고, 알짜힘이 작용하므로 물체는 점점 빨라지는 가속도 운동을 해요.",
+      trap: "등속 = 합력 0이라는 사실을 이용해 먼저 마찰력 값을 구해 놓는 것이 포인트예요. 두 힘을 그냥 더해 24 N으로 계산하면 방향을 고려하지 않은 실수예요.",
+      key: "합력 = 같은 방향은 더하고 반대 방향은 빼기, 등속 ⇒ 합력 0"
+    },
+    {
+      id: 13, unit: "force", diff: "adv", topic: "부력 계산", fig: "buoyScale",
+      q: "그림과 같이 같은 공을 용수철저울에 매달아 공기 중에서는 100 g, 물에 완전히 잠그니 80 g이 나왔다. 공이 물에서 받는 부력의 크기는?",
+      choices: ["100 g", "20 g", "180 g", "80 g"],
+      answer: 1,
+      why: "물에 잠기면 부력이 위로 작용해 저울이 가리키는 무게가 줄어들어요. 잃어버린 무게 100 g − 80 g = 20 g이 곧 부력의 크기예요.",
+      trap: "물속 눈금(80 g)이나 공기 중 눈금(100 g)을 그대로 부력이라고 하지 않도록 주의하세요. 부력 = 공기 중 눈금 − 액체 속 눈금(잃은 무게)이에요.",
+      key: "부력 = 공기 중 무게 − 액체 속 무게 (잃은 무게)"
+    },
+    {
+      id: 14, unit: "force", diff: "adv", topic: "부력·잠긴 부피·액체 밀도",
+      q: "같은 공을 세 가지 상황에 넣었다. (가) 물에 절반 잠김, (나) 물에 완전히 잠김, (다) 짠물에 완전히 잠김. 공이 받는 부력의 크기를 큰 순서대로 옳게 나타낸 것은? <span class='sm'>(짠물의 밀도는 물보다 크다)</span>",
+      choices: ["(가) > (나) > (다)", "(나) > (다) > (가)", "(다) > (나) > (가)", "(가) = (나) = (다)"],
+      answer: 2,
+      why: "부력은 잠긴 부피와 액체의 밀도에 비례해요. (나)와 (다)는 완전히 잠겼지만 짠물의 밀도가 더 크므로 (다) > (나)이고, (가)는 잠긴 부피가 절반이므로 부력이 가장 작아요.",
+      trap: "완전히 잠겼다고 무조건 부력이 같은 게 아니에요. 잠긴 <b>부피</b>가 같아도 액체의 <b>밀도</b>가 크면 부력이 더 커져요. 잠긴 부피 × 액체 밀도의 두 요소를 항상 함께 보세요.",
+      key: "부력 ∝ 잠긴 부피 × 액체의 밀도"
+    },
+    {
+      id: 15, unit: "force", diff: "adv", topic: "세 힘의 합력", fig: "forces3",
+      q: "그림과 같이 한 직선 위의 한 점에 세 힘이 작용할 때 합력의 크기와 방향은?",
+      choices: ["25 N, 오른쪽", "5 N, 왼쪽", "17 N, 오른쪽", "5 N, 오른쪽"],
+      answer: 3,
+      why: "오른쪽 힘의 합 = 15 N, 왼쪽 힘의 합 = 6 + 4 = 10 N이에요. 서로 반대 방향이므로 합력 = 15 − 10 = 5 N이고, 큰 쪽 방향인 오른쪽으로 작용해요.",
+      trap: "세 힘이라고 당황하지 말고 방향별로 묶어서(오른쪽 합, 왼쪽 합) 계산하세요. 크기를 전부 더해 25 N으로 고르면 ①에 넘어가는 함정이에요.",
+      key: "한 직선 위 합력: 같은 방향끼리 더한 뒤 반대 방향끼리 빼기"
+    },
+
+    /* ═══ 열 · 기본 ═══ */
+    {
+      id: 16, unit: "heat", diff: "basic", topic: "온도의 과학적 의미",
+      q: "온도를 과학적으로 나타낸 것으로 가장 적절한 것은?",
+      choices: [
+        "물체가 가진 열에너지의 총량",
+        "물체를 이루는 입자의 운동이 활발한 정도",
+        "물체를 이루는 입자의 수",
+        "물체가 주변으로 내보내는 빛의 세기"
+      ],
+      answer: 1,
+      why: "온도는 물체를 이루는 입자의 운동이 활발한 정도를 나타내는 양이에요. 온도가 높을수록 입자의 운동이 더 활발해요.",
+      trap: "열에너지의 <b>총량</b>은 입자 수와도 관련이 있어서 온도와 다른 개념이에요. '뜨겁다 = 입자가 빨리(활발하게) 움직인다'로 정리하세요.",
+      key: "온도 = 입자 운동의 활발한 정도"
+    },
+    {
+      id: 17, unit: "heat", diff: "basic", topic: "열의 이동",
+      q: "열의 이동에 대한 설명으로 옳은 것은?",
+      choices: [
+        "열은 온도가 낮은 곳에서 높은 곳으로 이동한다.",
+        "온도가 같은 두 물체 사이에서도 열이 이동한다.",
+        "열은 물체를 이루는 입자가 그대로 이동하는 것이다.",
+        "열은 온도가 높은 곳에서 낮은 곳으로 이동하는 에너지이다."
+      ],
+      answer: 3,
+      why: "열은 온도 차가 있을 때 온도가 높은 곳에서 낮은 곳으로 이동하는 에너지예요. 온도가 같아지면(열평형) 더 이상 열의 이동은 일어나지 않아요.",
+      trap: "열은 입자 자체가 이동하는 것이 아니라 에너지가 이동하는 것이에요. 입자 자체의 이동은 물질의 이동이고, 열의 이동과 구분하세요.",
+      key: "열의 이동: 높은 온도 → 낮은 온도, 온도 차가 있을 때만"
+    },
+    {
+      id: 18, unit: "heat", diff: "basic", topic: "열평형",
+      q: "80 °C의 쇠구슬을 20 °C의 물에 넣고 충분히 두었을 때, 열평형에 도달한 뒤의 상태로 옳은 것은?",
+      choices: [
+        "쇠구슬과 물의 온도가 같아지고 입자의 운동이 활발한 정도도 같아진다.",
+        "쇠구슬의 온도가 80 °C로 유지된다.",
+        "물의 온도가 20 °C로 유지된다.",
+        "쇠구슬의 입자 운동이 물의 입자 운동보다 계속 활발하다."
+      ],
+      answer: 0,
+      why: "열평형이 되면 두 물체의 온도가 같아지고, 온도가 같다는 것은 입자 운동의 활발한 정도도 같다는 뜻이에요. 쇠구슬은 열을 잃어 식고, 물은 열을 얻어 따뜻해져요.",
+      trap: "열평형의 최종 온도가 반드시 50 °C 같은 중간값은 아니에요(질량·비열에 따라 달라짐). 확실한 것은 '온도가 같아진다'는 사실이에요.",
+      key: "열평형: 온도 차 0, 잃은 열량 = 얻은 열량"
+    },
+    {
+      id: 19, unit: "heat", diff: "basic", topic: "열의 이동 방식",
+      q: "열의 이동 방식을 옳게 짝지은 것은?<br><span class='sm'>ㄱ. 국숫갱이에 국물이 끓어오르며 전체가 데워진다&nbsp;&nbsp;ㄴ. 모닥불 옆에서 멀리 떨어져도 따뜻함을 느낀다&nbsp;&nbsp;ㄷ. 뜨거운 스프를 젓가락으로 저을 때 손잡이가 뜨거워진다</span>",
+      choices: ["ㄱ. 대류, ㄴ. 전도, ㄷ. 복사", "ㄱ. 대류, ㄴ. 복사, ㄷ. 전도", "ㄱ. 전도, ㄴ. 대류, ㄷ. 복사", "ㄱ. 복사, ㄴ. 전도, ㄷ. 대류"],
+      answer: 1,
+      why: "ㄱ은 가열된 부분이 가벼워져 올라가고 찬 부분이 내려오며 전체가 데워지는 <b>대류</b>, ㄴ은 열이 공간을 통해 직접 전해지는 <b>복사</b>, ㄷ은 고체를 통해 열이 전해지는 <b>전도</b>예요.",
+      trap: "'멀리 떨어져도'라는 말이 나오면 복사, '흐름·순환'이 나오면 대류, '고체를 통해·접촉'이 나오면 전도예요. 액체·기체 전체가 데워지는 것은 대류라는 점도 함께 기억하세요.",
+      key: "전도(고체 접촉) · 대류(유체의 흐름) · 복사(공간 통과)"
+    },
+    {
+      id: 20, unit: "heat", diff: "basic", topic: "보온병의 원리", fig: "thermos",
+      q: "그림은 보온병의 구조를 나타낸 것이다. 보온병의 구조와 그것이 막는 열의 이동 방식이 바르게 짝지어진 것은?",
+      choices: [
+        "진공 이중 벽 → 복사를 막는다.",
+        "마개 → 복사를 막는다.",
+        "은도금된 표면 → 대류를 막는다.",
+        "은도금된 표면 → 복사를 막는다."
+      ],
+      answer: 3,
+      why: "진공 이중 벽은 전도와 대류를 막고(열이 전달될 물질이 없으므로), 은도금된 표면은 빛을 반사해 복사를 막고, 마개는 물방울(증발)과 대류·전도를 막아요.",
+      trap: "진공은 '전달할 물질이 없다'는 뜻이므로 전도·대류를 막아요. 은도금은 매끈반사라 복사를 막는다는 점을 그림과 함께 짝지어 기억하세요.",
+      key: "진공 → 전도·대류 차단, 은도금 → 복사 차단"
+    },
+    {
+      id: 21, unit: "heat", diff: "basic", topic: "비열",
+      q: "물의 비열이 다른 물질보다 크다는 것에 대한 설명으로 옳은 것은?",
+      choices: [
+        "같은 열량을 받으면 물이 가장 빨리 뜨거워진다.",
+        "물은 열에너지를 받아도 온도가 변하지 않는다.",
+        "물은 열을 방출해도 온도가 내려가지 않는다.",
+        "같은 열량을 받아도 물의 온도는 더 천천히 올라간다."
+      ],
+      answer: 3,
+      why: "비열이 크다는 것은 같은 열량을 받아도 온도가 덜 오른다는 뜻이에요. 그래서 물은 데우는 데 시간이 오래 걸리고, 식는 데도 오래 걸려요(바다의 온도 변화가 완만한 이유).",
+      trap: "비열이 크다 ≠ 온도가 안 오른다. 열을 받으면 분명 오르지만, 같은 열량으로 비교하면 다른 물질보다 <b>천천히</b> 오른다는 뜻이에요.",
+      key: "비열이 크다 = 같은 열량에 온도 변화가 작다"
+    },
+    {
+      id: 22, unit: "heat", diff: "basic", topic: "열팽창",
+      q: "고체의 열팽창을 고려해 설계한 사례로 옳은 것을 <b>모두</b> 고르면?<br><span class='sm'>ㄱ. 다리의 이음매 부분에 틈을 둔다&nbsp;&nbsp;ㄴ. 철교를 완전히 붙여 단단하게 만든다&nbsp;&nbsp;ㄷ. 전봇대 사이의 전선을 약간 느슨하게 연결한다&nbsp;&nbsp;ㄹ. 시멘트 바닥에 일정한 간격으로 줄눈을 넣는다</span>",
+      choices: ["ㄱ, ㄷ", "ㄱ, ㄷ, ㄹ", "ㄴ, ㄹ", "ㄱ, ㄴ, ㄷ, ㄹ"],
+      answer: 1,
+      why: "고체는 온도가 올라가면 팽창하므로, 팽창할 공간을 틈이나 느슨함으로 남겨 두면 팽창으로 인한 변형·파손을 막을 수 있어요. ㄱ ㄷ ㄹ이 모두 그런 설계예요.",
+      trap: "전선은 여름(고온)에 팽창해 처지고 겨울에 수축해 팽팽해지므로 느슨하게 연결해요. '견고하다'는 말(ㄴ)에 이끌려 팽창 틈을 없애는 설계를 옳다고 보면 안 돼요.",
+      key: "열팽창 대비 = 팽창할 공간(틈)을 남겨 둔다"
+    },
+    {
+      id: 23, unit: "heat", diff: "basic", topic: "바이메탈의 원리",
+      q: "바이메탈이 온도 변화에 따라 휘는 이유에 대한 설명으로 옳은 것은?",
+      choices: [
+        "두 금속의 열팽창 정도가 달라 길이 변화에 차이가 생기기 때문이다.",
+        "두 금속이 열을 받으면 모두 같은 만큼 수축하기 때문이다.",
+        "열을 받으면 한쪽 금속만 녹아내리기 때문이다.",
+        "두 금속의 무게가 달라 무거운 쪽으로 처지기 때문이다."
+      ],
+      answer: 0,
+      why: "바이메탈은 열팽창 정도가 다른 두 금속을 붙여 놓은 것이에요. 가열하면 팽창이 큰 금속이 더 길어져 붙어 있는 채로 휘고, 냉각하면 반대 방향으로 휘어요.",
+      trap: "휘는 방향 자체보다 '왜 휘는가'를 물었을 때는 팽창 정도의 차이가 답이에요. 방향은 별도 문제로 자주 나오니 심화 문제와 함께 정리하세요.",
+      key: "바이메탈 = 팽창 정도가 다른 두 금속의 접합"
+    },
+
+    /* ═══ 열 · 심화 ═══ */
+    {
+      id: 24, unit: "heat", diff: "adv", topic: "열평형 그래프 해석", fig: "eqGraph",
+      q: "그림은 온도가 다른 두 물을 섞었을 때의 온도-시간 그래프이다. 그래프에 대한 해석으로 옳은 것은?",
+      choices: [
+        "A가 잃은 열량과 B가 얻은 열량은 항상 같다.",
+        "최종 온도는 반드시 50 °C가 된다.",
+        "열평형에 도달한 뒤에도 A의 입자 운동이 더 활발하다.",
+        "B가 얻은 열량이 A가 잃은 열량보다 항상 크다."
+      ],
+      answer: 0,
+      why: "A(뜨거운 물)가 잃은 열량이 B(찬물)가 얻은 열량과 같아서 두 물의 온도가 같은 최종 온도에 도달해요(외부로 열 손실이 없다고 가정). 열평형 후에는 두 물의 온도, 즉 입자 운동의 활발한 정도가 같아요.",
+      trap: "최종 온도는 두 물의 질량과 비열에 따라 달라지므로 반드시 50 °C라는 보기는 틀렸어요. '잃은 열량 = 얻은 열량'이라는 열평형의 핵심 관계를 그래프에서 읽어내세요.",
+      key: "열평형: 잃은 열량 = 얻은 열량, 최종 온도에서 두 온도 곡선이 만남"
+    },
+    {
+      id: 25, unit: "heat", diff: "adv", topic: "잃은 열량 = 얻은 열량 계산",
+      q: "90 °C의 물 100 g과 30 °C의 물 200 g을 섞었을 때 최종 온도는? <span class='sm'>(열 손실은 없다)</span>",
+      choices: ["45 °C", "60 °C", "50 °C", "55 °C"],
+      answer: 2,
+      why: "같은 물이므로 비열이 같고, 잃은 열량 = 얻은 열량을 온도 변화로 쓰면 100 × (90 − t) = 200 × (t − 30). 9000 − 100t = 200t − 6000, 300t = 15000, t = 50 °C예요.",
+      trap: "질량이 다르면 최종 온도는 질량이 큰 쪽(30 °C 물)의 시작 온도에 더 가까워져요. 단순 평균인 60 °C로 고르면 ②에 넘어가는 함정이에요.",
+      key: "m₁c(t₁ − t) = m₂c(t − t₂), 비열이 같으면 질량 × 온도 변화로 계산"
+    },
+    {
+      id: 26, unit: "heat", diff: "adv", topic: "비열 비교 실험", fig: "heatCompare",
+      q: "그림과 같이 같은 알코올램프로 물 100 g과 기름 100 g을 같은 시간 동안 가열했더니 물의 온도는 8 °C, 기름의 온도는 24 °C 상승했다. 실험 결과에 대한 해석으로 옳은 것은?",
+      choices: [
+        "기름의 비열은 물의 비열의 1/3이다.",
+        "물의 비열이 기름의 비열보다 작다.",
+        "기름의 비열은 물의 비열의 3배이다.",
+        "두 액체의 비열은 같다."
+      ],
+      answer: 0,
+      why: "같은 질량에 같은 열량(같은 가열 시간)을 받았을 때 온도 상승은 비열에 반비례해요. 온도 상승이 물 : 기름 = 8 : 24 = 1 : 3이므로 비열은 물 : 기름 = 3 : 1, 즉 기름의 비열은 물의 1/3이에요.",
+      trap: "온도가 많이 오른 쪽이 비열이 <b>작은</b> 물질이에요. '더 뜨거워졌다 = 비열이 크다'로 착각하면 ③을 고르게 돼요.",
+      key: "같은 열량·질량: 온도 상승 ∝ 1/비열 (반비례)"
+    },
+    {
+      id: 27, unit: "heat", diff: "adv", topic: "Q = cmΔt 계산",
+      q: "비열이 4.2 J/(g·°C)인 물 300 g의 온도를 20 °C에서 40 °C로 올리는 데 필요한 열량은?",
+      choices: ["2520 J", "12600 J", "4200 J", "25200 J"],
+      answer: 3,
+      why: "Q = cmΔt = 4.2 J/(g·°C) × 300 g × (40 − 20) °C = 4.2 × 300 × 20 = 25200 J이에요.",
+      trap: "온도 변화는 (최종 온도 − 처음 온도) = Δt = 20 °C예요. 40을 그대로 넣거나(50400), 질량 300을 빼먹고 계산하면 틀려요. 공식에 들어갈 세 값을 먼저 정리하고 대입하세요.",
+      key: "Q = c × m × Δt"
+    },
+    {
+      id: 28, unit: "heat", diff: "adv", topic: "그래프에서 비열 비 구하기", fig: "heatGraph2",
+      q: "그림은 같은 질량의 두 물질 A, B를 같은 열원으로 가열할 때의 온도-시간 그래프이다. A와 B의 비열의 크기 관계로 옳은 것은?",
+      choices: ["A의 비열이 B의 비열보다 2배 크다.", "B의 비열이 A의 비열보다 2배 크다.", "A와 B의 비열은 같다.", "A의 비열이 B의 비열보다 4배 크다."],
+      answer: 0,
+      why: "5분 동안 같은 열량을 받았을 때 온도 상승은 A가 Δt, B가 2Δt로 A의 2배예요. 온도 상승과 비열은 반비례이므로 비열은 A : B = 2 : 1, 즉 A의 비열이 B의 2배예요.",
+      trap: "그래프의 기울기가 가파른 쪽(B)이 비열이 작은 물질이에요. '온도가 더 오른 물질 = 비열이 크다'는 정반대의 함정이에요.",
+      key: "같은 질량·열원·시간: 비열 ∝ 1/온도 상승"
+    },
+    {
+      id: 29, unit: "heat", diff: "adv", topic: "바이메탈의 휘는 방향", fig: "bimetal",
+      q: "그림과 같이 팽창 정도가 큰 황동을 위쪽에, 팽창 정도가 작은 쇠를 아래쪽에 붙인 바이메탈을 가열하면 어떻게 되는가?",
+      choices: [
+        "쇠 쪽(아래)으로 볼록하게 휜다.",
+        "황동 쪽(위)으로 볼록하게 휜다.",
+        "휘지 않고 그대로 있다.",
+        "황동과 쇠가 분리된다."
+      ],
+      answer: 1,
+      why: "가열하면 팽창이 큰 황동이 더 길어지고, 쇠보다 바깥쪽(위쪽)으로 볼록하게 휘어요. 즉 팽창이 작은 쪽(쇠) 안쪽으로 오목하게 휘어요. 냉각하면 반대 방향으로 휘어요.",
+      trap: "규칙은 하나예요: 가열 시 <b>팽창 큰 금속이 바깥쪽(볼록)</b>. 그림에서 어느 금속이 위/아래인지만 확인하면 방향을 바로 정할 수 있어요.",
+      key: "가열: 팽창 큰 금속이 바깥쪽으로 볼록 / 냉각: 반대"
+    },
+    {
+      id: 30, unit: "heat", diff: "adv", topic: "열팽창 생활 응용",
+      q: "유리병의 금속 뚜껑이 잘 열리지 않을 때 뚜껑 부분에 뜨거운 물을 부어주면 잘 열린다. 그 이유로 가장 적절한 것은?",
+      choices: [
+        "금속 뚜껑이 유리보다 열팽창이 커서 뚜껑이 더 팽창해 틈이 벌어지기 때문이다.",
+        "뜨거운 물이 뚜껑과 병 사이의 공기를 녹여 없애기 때문이다.",
+        "유리가 금속보다 열팽창이 커서 병 입구가 넓어지기 때문이다.",
+        "뜨거운 물이 뚜껑의 무게를 줄여 주기 때문이다."
+      ],
+      answer: 0,
+      why: "일반적으로 금속의 열팽창이 유리보다 커요. 뚜껑만 뜨겁게 하면 금속 뚜껑이 유리보다 더 많이 팽창해 틈이 벌어지고, 이때문에 잘 열리게 돼요.",
+      trap: "열팽창 정도는 물질마다 달라요(금속 > 유리). '둘 다 팽창하니까 소용없다'가 아니라, <b>팽창의 차이</b>를 이용한 생활의 지혜라는 점이 포인트예요.",
+      key: "물질별 열팽창 정도의 차이를 이용한 응용"
+    }
+  ];
+
+  /* ── 상태 ─────────────────────────────────── */
+  var state = {};           // id -> { picked, correct }
+  var curUnit = "all";      // all | force | heat
+  var curDiff = "all";      // all | basic | adv
+  var wrongOnly = false;
+
+  var qmap = {};
+  QUESTIONS.forEach(function (q) { qmap[q.id] = q; });
+
+  function load() {
+    QUESTIONS.forEach(function (q) {
+      var raw = null;
+      try { raw = localStorage.getItem(PREFIX + q.id); } catch (e) {}
+      if (raw) {
+        try {
+          var v = JSON.parse(raw);
+          if (v && typeof v.picked === "number") state[q.id] = { picked: v.picked, correct: v.picked === q.answer };
+        } catch (e) {}
+      }
+    });
+  }
+  function save(q, picked) {
+    try { localStorage.setItem(PREFIX + q.id, JSON.stringify({ picked: picked, correct: picked === q.answer })); } catch (e) {}
+  }
+  function clearAll() {
+    QUESTIONS.forEach(function (q) {
+      try { localStorage.removeItem(PREFIX + q.id); } catch (e) {}
+    });
+    state = {};
+  }
+
+  function filteredIds() {
+    return QUESTIONS.filter(function (q) {
+      if (curUnit !== "all" && q.unit !== curUnit) return false;
+      if (curDiff !== "all" && q.diff !== curDiff) return false;
+      if (wrongOnly && !(state[q.id] && !state[q.id].correct)) return false;
+      return true;
+    }).map(function (q) { return q.id; });
+  }
+
+  function stats(ids) {
+    var solved = 0, correct = 0;
+    ids.forEach(function (id) {
+      var st = state[id];
+      if (st) { solved++; if (st.correct) correct++; }
+    });
+    return { solved: solved, correct: correct, wrong: solved - correct,
+      rate: solved ? Math.round(correct / solved * 100) : 0 };
+  }
+
+  /* ── 렌더링 ───────────────────────────────── */
+  function $(sel) { return document.querySelector(sel); }
+
+  function renderChips() {
+    var uc = [
+      { k: "all", label: "전체", cnt: QUESTIONS.length },
+      { k: "force", label: UNITS.force.label, cnt: QUESTIONS.filter(function (q) { return q.unit === "force"; }).length },
+      { k: "heat", label: UNITS.heat.label, cnt: QUESTIONS.filter(function (q) { return q.unit === "heat"; }).length }
+    ];
+    $("#unitChips").innerHTML = uc.map(function (c) {
+      return '<button type="button" class="fchip" data-unit="' + c.k + '" aria-pressed="' + (curUnit === c.k) + '">' + c.label + ' <span class="cnt">' + c.cnt + "</span></button>";
+    }).join("");
+    var dc = [
+      { k: "all", label: "전체", cnt: QUESTIONS.length },
+      { k: "basic", label: "기본", cnt: QUESTIONS.filter(function (q) { return q.diff === "basic"; }).length },
+      { k: "adv", label: "심화", cnt: QUESTIONS.filter(function (q) { return q.diff === "adv"; }).length }
+    ];
+    $("#diffChips").innerHTML = dc.map(function (c) {
+      return '<button type="button" class="fchip" data-diff="' + c.k + '" aria-pressed="' + (curDiff === c.k) + '">' + c.label + ' <span class="cnt">' + c.cnt + "</span></button>";
+    }).join("");
+  }
+
+  function renderSummary() {
+    var all = stats(QUESTIONS.map(function (q) { return q.id; }));
+    $("#rateNum").textContent = all.rate;
+    $("#barFill").style.width = all.rate + "%";
+    $("#numCorrect").textContent = all.correct;
+    $("#numWrong").textContent = all.wrong;
+    $("#numSolved").textContent = all.solved + "/" + QUESTIONS.length;
+
+    var cells = [
+      { u: "force", d: "basic", name: "힘의 작용 · 기본", color: "var(--c-basic)" },
+      { u: "force", d: "adv", name: "힘의 작용 · 심화", color: "var(--c-adv)" },
+      { u: "heat", d: "basic", name: "열 · 기본", color: "var(--c-basic)" },
+      { u: "heat", d: "adv", name: "열 · 심화", color: "var(--c-adv)" }
+    ];
+    $("#rateGrid").innerHTML = cells.map(function (c) {
+      var ids = QUESTIONS.filter(function (q) { return q.unit === c.u && q.diff === c.d; }).map(function (q) { return q.id; });
+      var st = stats(ids);
+      return '<div class="rate-cell">' +
+        '<div class="rc-head"><span class="rc-dot" style="background:' + c.color + '"></span>' + c.name + "</div>" +
+        '<div class="rc-rate">' + st.rate + "<small style='font-size:12px;color:var(--ink-3)'>%</small></div>" +
+        '<div class="rc-nums">' + st.correct + "/" + ids.length + " 정답" + (st.wrong ? " · 오답 " + st.wrong : "") + "</div>" +
+        "</div>";
+    }).join("");
+  }
+
+  function renderWrongBtn() {
+    var wrongIds = QUESTIONS.filter(function (q) {
+      if (curUnit !== "all" && q.unit !== curUnit) return false;
+      if (curDiff !== "all" && q.diff !== curDiff) return false;
+      return state[q.id] && !state[q.id].correct;
+    }).map(function (q) { return q.id; });
+    $("#wrongBadge").textContent = wrongIds.length;
+    $("#wrongToggle").disabled = wrongIds.length === 0 && !wrongOnly;
+    $("#wrongToggle").setAttribute("aria-pressed", wrongOnly ? "true" : "false");
+  }
+
+  function figHTML(q) {
+    if (!q.fig || !FIGS[q.fig]) return "";
+    return '<div class="q-fig">' + FIGS[q.fig]() + "</div>";
+  }
+
+  function cardHTML(q) {
+    var st = state[q.id];
+    var u = UNITS[q.unit], d = DIFFS[q.diff];
+    var result = "";
+    if (st) {
+      if (st.correct) result = wrongOnly ? '<span class="q-result fixed">해결!</span>' : '<span class="q-result ok">정답</span>';
+      else result = '<span class="q-result no">오답</span>';
+    }
+    var no = q.id < 10 ? "0" + q.id : String(q.id);
+    var choices = "";
+    q.choices.forEach(function (text, i) {
+      var cls = "choice", flag = "";
+      if (st) {
+        if (i === q.answer) { cls += " is-correct"; flag = '<span class="flag">정답</span>'; }
+        else if (i === st.picked) { cls += " is-wrong"; flag = '<span class="flag">내 선택</span>'; }
+        else { cls += " is-dim"; }
+      }
+      choices += '<button type="button" class="' + cls + '" data-q="' + q.id + '" data-i="' + i + '" aria-pressed="' + (st && st.picked === i ? "true" : "false") + '">' +
+        '<span class="mark" aria-hidden="true">' + MARKS[i] + '</span><span class="txt">' + text + "</span>" + flag + "</button>";
+    });
+    var explain = "";
+    if (st) {
+      var note = st.correct ? "" : '<p class="explain-note">정답은 <b>' + MARKS[q.answer] + "</b>예요. 다른 보기를 눌러 다시 풀면 기록이 바뀌어요.</p>";
+      explain = '<div class="explain">' + note +
+        (q.key ? '<div class="ex key"><h4>핵심 원리 · 공식</h4><p>' + q.key + "</p></div>" : "") +
+        '<div class="ex why"><h4>정답인 이유</h4><p>' + q.why + "</p></div>" +
+        '<div class="ex trap"><h4>오답 포인트</h4><p>' + q.trap + "</p></div>" +
+        "</div>";
+    }
+    return '<article class="q-card" data-q="' + q.id + '" style="--qc:' + u.color + '">' +
+      '<header class="q-head">' +
+        '<span class="q-no">Q' + no + '</span>' +
+        '<span class="q-topic">' + q.topic + '</span>' +
+        (wrongOnly ? '<span class="q-topic" style="color:' + u.color + ';font-weight:700">' + u.label + "</span>" : "") +
+        '<span class="q-diff ' + d.cls + '">' + d.label + "</span>" + result +
+      "</header>" +
+      '<p class="q-text">' + q.q + "</p>" +
+      figHTML(q) +
+      '<div class="choices">' + choices + "</div>" +
+      explain +
+      "</article>";
+  }
+
+  function renderList() {
+    var ids = filteredIds();
+    var title = [];
+    title.push(curUnit === "all" ? "전체" : UNITS[curUnit].label.replace(/^\S+\s/, ""));
+    title.push(curDiff === "all" ? "전체" : DIFFS[curDiff].label);
+    $("#listTitle").textContent = wrongOnly ? "오답 다시 풀기 · " + title.join(" · ") : title.join(" · ");
+    $("#listCount").textContent = ids.length + "문항";
+    if (ids.length === 0) {
+      $("#qList").innerHTML = '<div class="empty">' +
+        '<div class="empty-ico" aria-hidden="true">✓</div>' +
+        "<h3>지금은 틀린 문제가 없어요</h3>" +
+        "<p>선택한 범위에서 틀린 문제가 없거나 아직 풀지 않았어요.<br>필터를 바꿔 다른 문제를 풀어 보세요.</p>" +
+        "</div>";
+      return;
+    }
+    $("#qList").innerHTML = ids.map(function (id) { return cardHTML(qmap[id]); }).join("");
+  }
+
+  function renderAll() {
+    renderChips();
+    renderSummary();
+    renderWrongBtn();
+    renderList();
+  }
+
+  function refreshCard(id) {
+    var card = document.querySelector('.q-card[data-q="' + id + '"]');
+    if (!card) return;
+    var tmp = document.createElement("div");
+    tmp.innerHTML = cardHTML(qmap[id]);
+    var fresh = tmp.firstElementChild;
+    card.replaceWith(fresh);
+  }
+
+  function announce(msg) {
+    var live = $("#live");
+    if (live) { live.textContent = ""; setTimeout(function () { live.textContent = msg; }, 30); }
+  }
+
+  /* ── 이벤트 ───────────────────────────────── */
+  $("#unitChips").addEventListener("click", function (ev) {
+    var btn = ev.target.closest(".fchip");
+    if (!btn) return;
+    curUnit = btn.getAttribute("data-unit");
+    renderAll();
+  });
+  $("#diffChips").addEventListener("click", function (ev) {
+    var btn = ev.target.closest(".fchip");
+    if (!btn) return;
+    curDiff = btn.getAttribute("data-diff");
+    renderAll();
+  });
+  $("#wrongToggle").addEventListener("click", function () {
+    wrongOnly = !wrongOnly;
+    renderAll();
+    if (wrongOnly) announce("오답만 다시 풀기 모드예요.");
+  });
+  $("#qList").addEventListener("click", function (ev) {
+    var btn = ev.target.closest(".choice");
+    if (!btn) return;
+    var id = Number(btn.getAttribute("data-q"));
+    var picked = Number(btn.getAttribute("data-i"));
+    var q = qmap[id];
+    state[id] = { picked: picked, correct: picked === q.answer };
+    save(q, picked);
+    refreshCard(id);
+    renderSummary();
+    renderWrongBtn();
+    announce(picked === q.answer ? (id + "번 문제 정답이에요!") : (id + "번 문제는 오답이에요. 정답은 " + MARKS[q.answer] + "번."));
+  });
+  $("#resetBtn").addEventListener("click", function () {
+    $("#resetConfirm").hidden = false;
+    $("#resetDone").hidden = true;
+  });
+  $("#resetNo").addEventListener("click", function () {
+    $("#resetConfirm").hidden = true;
+  });
+  $("#resetYes").addEventListener("click", function () {
+    clearAll();
+    $("#resetConfirm").hidden = true;
+    wrongOnly = false;
+    renderAll();
+    $("#resetDone").hidden = false;
+    setTimeout(function () { $("#resetDone").hidden = true; }, 2200);
+    announce("모든 풀이 기록을 지웠어요.");
+  });
+
+  /* ── 요청 링크: 앱 밖(웹)에서도 쓸 수 있게 폴백 ── */
+  var moreLink = document.querySelector(".more-link");
+  if (moreLink) {
+    moreLink.addEventListener("click", function () {
+      var href = moreLink.getAttribute("href") || "";
+      var phrase = href.replace(/^prompt!?:/, "");
+      var tip = moreLink.querySelector(".more-body small");
+      if (phrase && navigator.clipboard && navigator.clipboard.writeText) {
+        try { navigator.clipboard.writeText(phrase).catch(function () {}); } catch (e) {}
+      }
+      if (tip) {
+        if (!tip.getAttribute("data-orig")) tip.setAttribute("data-orig", tip.textContent);
+        tip.textContent = "요청 문구를 복사했어요 — Pickle 대화창에 붙여넣어 주세요";
+        setTimeout(function () {
+          var orig = tip.getAttribute("data-orig");
+          if (orig) tip.textContent = orig;
+        }, 4000);
+      }
+    });
+  }
+
+  /* ── 시작 ─────────────────────────────────── */
+  load();
+  renderAll();
+})();
+</script>
+</body>
+</html>
